@@ -1,0 +1,230 @@
+{
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Dawn Residency",
+      "city": "Peshawar",
+      "type": "Residential"
+    },
+    {
+      "id": "C002",
+      "name": "Khyber Learning Centre",
+      "city": "Mardan",
+      "type": "Institutional"
+    },
+    {
+      "id": "C003",
+      "name": "North Ridge Retail",
+      "city": "Islamabad",
+      "type": "Commercial"
+    },
+    {
+      "id": "C004",
+      "name": "Green Court House",
+      "city": "Nowshera",
+      "type": "Residential"
+    },
+    {
+      "id": "C005",
+      "name": "Riverbend Clinic",
+      "city": "Abbottabad",
+      "type": "Commercial"
+    },
+    {
+      "id": "C006",
+      "name": "Summit Workshop",
+      "city": "Swat",
+      "type": "Commercial"
+    },
+    {
+      "id": "C007",
+      "name": "Cedar Lane Home",
+      "city": "Peshawar",
+      "type": "Residential"
+    },
+    {
+      "id": "C008",
+      "name": "Vista School",
+      "city": "Islamabad",
+      "type": "Institutional"
+    },
+    {
+      "id": "C009",
+      "name": "Maple Heights",
+      "city": "Mardan",
+      "type": "Residential"
+    },
+    {
+      "id": "C010",
+      "name": "Frontier Market",
+      "city": "Peshawar",
+      "type": "Commercial"
+    },
+    {
+      "id": "C011",
+      "name": "Blue Valley Centre",
+      "city": "Swat",
+      "type": "Institutional"
+    },
+    {
+      "id": "C012",
+      "name": "Sunset House",
+      "city": "Nowshera",
+      "type": "Residential"
+    }
+  ],
+  "projects": [
+    {
+      "id": "P001",
+      "customerId": "C001",
+      "name": "Rooftop hybrid",
+      "capacity": 6,
+      "quote": 620000,
+      "stage": "Completed",
+      "due": "2026-11-10"
+    },
+    {
+      "id": "P002",
+      "customerId": "C002",
+      "name": "School roof array",
+      "capacity": 24,
+      "quote": 2350000,
+      "stage": "Installing",
+      "due": "2026-12-12"
+    },
+    {
+      "id": "P003",
+      "customerId": "C003",
+      "name": "Retail grid-tied",
+      "capacity": 18,
+      "quote": 1850000,
+      "stage": "Approved",
+      "due": "2026-12-18"
+    },
+    {
+      "id": "P004",
+      "customerId": "C004",
+      "name": "Home backup",
+      "capacity": 5,
+      "quote": 540000,
+      "stage": "Quoted",
+      "due": "2026-12-20"
+    },
+    {
+      "id": "P005",
+      "customerId": "C005",
+      "name": "Clinic hybrid",
+      "capacity": 15,
+      "quote": 1600000,
+      "stage": "Installing",
+      "due": "2026-12-13"
+    },
+    {
+      "id": "P006",
+      "customerId": "C006",
+      "name": "Workshop PV",
+      "capacity": 12,
+      "quote": 1120000,
+      "stage": "Lead",
+      "due": "2026-12-24"
+    },
+    {
+      "id": "P007",
+      "customerId": "C007",
+      "name": "Residential PV",
+      "capacity": 8,
+      "quote": 790000,
+      "stage": "Completed",
+      "due": "2026-11-26"
+    },
+    {
+      "id": "P008",
+      "customerId": "C008",
+      "name": "Campus roof array",
+      "capacity": 30,
+      "quote": 2900000,
+      "stage": "Approved",
+      "due": "2026-12-28"
+    },
+    {
+      "id": "P009",
+      "customerId": "C009",
+      "name": "Home upgrade",
+      "capacity": 7,
+      "quote": 720000,
+      "stage": "Quoted",
+      "due": "2027-01-06"
+    },
+    {
+      "id": "P010",
+      "customerId": "C010",
+      "name": "Market block PV",
+      "capacity": 25,
+      "quote": 2520000,
+      "stage": "Lead",
+      "due": "2027-01-10"
+    },
+    {
+      "id": "P011",
+      "customerId": "C011",
+      "name": "Centre rooftop",
+      "capacity": 20,
+      "quote": 1980000,
+      "stage": "Cancelled",
+      "due": "2026-12-08"
+    },
+    {
+      "id": "P012",
+      "customerId": "C012",
+      "name": "Home hybrid",
+      "capacity": 10,
+      "quote": 985000,
+      "stage": "Completed",
+      "due": "2026-12-04"
+    }
+  ],
+  "payments": [
+    {
+      "id": "R001",
+      "projectId": "P001",
+      "amount": 620000,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "R002",
+      "projectId": "P002",
+      "amount": 800000,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "R003",
+      "projectId": "P003",
+      "amount": 350000,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "R004",
+      "projectId": "P005",
+      "amount": 650000,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "R005",
+      "projectId": "P007",
+      "amount": 790000,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "R006",
+      "projectId": "P008",
+      "amount": 500000,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "R007",
+      "projectId": "P012",
+      "amount": 985000,
+      "date": "2026-12-05"
+    }
+  ]
+}
